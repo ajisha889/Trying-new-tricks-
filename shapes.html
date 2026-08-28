@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .square{
+            height: 50px;
+            width: 50px;
+            background: blue;
+        }
+        .circle{
+            height:50px;
+            width:50px;
+            border-radius: 50%;
+            background: green;
+        }
+        .triangle{
+            height: 0;
+            width: 0;
+            border-left: 50px solid transparent ;
+            border-right: 50px solid transparent ;
+            border-bottom: 100px solid yellowgreen;
+        }
+        .diamond{
+            height:50px;
+            width:50px;
+            background: gold;
+            transform: rotate(45deg);
+        }
+        .heart{
+            height: 100px;
+            width: 100px;
+            transform: rotate(45deg);
+            background: red;
+            position: relative;
+        }
+        .heart::before, .heart::after{
+            content: "";
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background: red;
+           display: block;
+           position: absolute;
+           top:-15px;
+           left:0;
+        }
+        .heart::before{
+            top:-50px;
+            left: 0;
+        }
+        .heart::after{
+            top:0;
+            left: -50px;
+        }
+        .star{
+             height: 0;
+            width: 0;
+            border-left: 50px solid transparent ;
+            border-right: 50px solid transparent ;
+            border-bottom: 100px solid purple;
+            position:relative;
+        }
+        .star::before{
+            content: "";
+            position: absolute;
+            top: 30px;
+            left: -50px;
+             height: 0;
+            width: 0;
+            border-left: 50px solid transparent ;
+            border-right: 50px solid transparent ;
+            border-top: 100px solid purple;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="square"></div>
+    <br><br>
+    <div class="circle"></div> <br><br>
+    <div class="triangle"></div> <br><br>
+    <div class="diamond"></div> <br><br>
+    <div class="heart"></div> <br><br>
+    <div class="star"></div> <br><br>
+
+</body>
+</html>
